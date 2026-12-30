@@ -1,0 +1,5 @@
+{"id":"q1","question":"Which retriever does Aurora use?","answer":"Cedar","gold_doc_ids":["d1"],"answerable":true}
+{"id":"q2","question":"Which library does the Aurora retriever index?","answer":"Lantern","gold_doc_ids":["d1","d2"],"answerable":true}
+{"id":"q3","question":"Who maintains the library indexed by the Aurora retriever?","answer":"Atlas team","gold_doc_ids":["d1","d2","d4"],"answerable":true}
+{"id":"q4","question":"When was Willow introduced?","answer":"2023","gold_doc_ids":["d3"],"answerable":true}
+{"id":"q5","question":"What is the price of Cedar?","answer":null,"gold_doc_ids":[],"answerable":false}
